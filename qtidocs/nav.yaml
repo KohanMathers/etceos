@@ -1,0 +1,62 @@
+- path: ""
+  title: Home
+- path: getting-started
+  title: Getting started
+- title: Guides
+  items:
+    - path: guide/connecting
+      title: Connecting
+    - path: guide/commands
+      title: The command builder
+    - path: guide/actions
+      title: Direct actions
+    - path: guide/reading
+      title: Reading show data
+    - path: guide/events
+      title: Events and live state
+    - path: guide/banks
+      title: Fader and direct-select banks
+    - path: guide/asyncio
+      title: asyncio
+    - path: guide/safety
+      title: Safety
+    - path: guide/offline-shows
+      title: Building shows offline
+    - path: guide/testing-scripts
+      title: Testing your scripts
+- path: cli
+  title: Command-line tool
+- path: web-remote
+  title: Web remote
+- title: Reference
+  items:
+    - path: reference/eos-behaviour
+      title: Eos behaviour notes
+    - path: reference/reply-formats
+      title: Reply formats
+    - title: API reference
+      items:
+        - path: reference/api
+          title: Overview
+        - path: reference/api/clients
+          title: Eos and AsyncEos
+        - path: reference/api/command
+          title: Command builder
+        - path: reference/api/collections
+          title: Collections
+        - path: reference/api/models
+          title: Models
+        - path: reference/api/events
+          title: Events and state
+        - path: reference/api/values
+          title: ChannelSet and Key
+        - path: reference/api/exceptions
+          title: Exceptions
+        - path: reference/api/export
+          title: etceos.export
+        - path: reference/api/testing
+          title: etceos.testing
+        - path: reference/api/web
+          title: etceos.web
+- path: development
+  title: Development
