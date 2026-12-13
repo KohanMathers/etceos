@@ -18,7 +18,7 @@ etceos = "etceos.cli:main"
 packages = ["src/etceos"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-asyncio>=0.23", "mypy>=1.10", "ruff>=0.5"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "mypy>=1.10", "ruff>=0.5", "pyyaml>=6"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -3,6 +3,7 @@ from __future__ import annotations
 import dataclasses
 import enum
 import inspect
+import json
 import re
 import sys
 from collections.abc import Callable
@@ -154,7 +155,15 @@ def render_fields(cls: type) -> list[str]:
 
 
 def page(title: str, description: str, order: int, body: list[str]) -> str:
-    front = ["---", f"title: {title}", f"description: {description}", f"order: {order}", "---", HEADER, ""]
+    front = [
+        "---",
+        f"title: {json.dumps(title)}",
+        f"description: {json.dumps(description)}",
+        f"order: {order}",
+        "---",
+        HEADER,
+        "",
+    ]
     text = "\n".join([*front, unwrap("\n".join([f"# {title}", "", *body]))]).rstrip() + "\n"
     return re.sub(r"\n{3,}", "\n\n", text)
 
